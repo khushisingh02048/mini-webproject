@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Student Portfolio — Your Name</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-grid">
+      <a class="brand" href="#">Your Name</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="theme-toggle" class="btn-toggle" aria-label="Toggle theme">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1>Hi, I'm Khushi Singh</h1>
+          <p class="lead">I build thoughtful, accessible interfaces and learning-focused projects. I’m currently studying in B.tech CSE(Core) and open to internships.</p>
+          <p class="hero-actions">
+            <a class="btn" href="#projects">View Work</a>
+            <a class="btn btn-outline" href="resume.pdf" download>Download Resume</a>
+          </p>
+        </div>
+        <div class="hero-card" aria-hidden="true">
+          <div class="avatar-placeholder">A</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <h2>About</h2>
+        <div class="about-grid">
+          <p>I am a motivated and enthusiastic student who is eager to learn new skills and grow academically and professionally. I have a strong interest in technology and enjoy working on basic programming and problem-solving tasks. I am always open to learning, improving my abilities, and taking on new challenges that help me build a better future.</p>
+          <ul>
+            <li><strong>Education:</strong> B.Sc. in Computer Science (in progress)</li>
+            <li><strong>Interests:</strong> UI/UX, Frontend, Accessibility</li>
+            <li><strong>Availability:</strong> Open to internships & collaborations</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <h2>Selected Projects</h2>
+        <div class="projects-grid">
+          <article class="card">
+            <div class="card-media" style="background-image:url('https://source.unsplash.com/800x600/?web,app');"></div>
+            <div class="card-body">
+              <h3>Project Title One</h3>
+              <p>Short description explaining the goal, tech used, and outcome. Replace with your own project details.</p>
+              <p class="card-actions"><a class="link" href="#">Live</a> · <a class="link" href="#">Code</a></p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media" style="background-image:url('https://source.unsplash.com/801x601/?product,design');"></div>
+            <div class="card-body">
+              <h3>Project Title Two</h3>
+              <p>Short description showing user impact, role, and technologies. Great place to show screenshots and links.</p>
+              <p class="card-actions"><a class="link" href="#">Live</a> · <a class="link" href="#">Code</a></p>
+            </div>
+          </article>
+
+          <article class="card muted">
+            <div class="card-media" style="background-image:url('https://source.unsplash.com/802x602/?code,app');"></div>
+            <div class="card-body">
+              <h3>Project Title Three</h3>
+              <p>Prototype, coursework, or open-source contributions — briefly explain the problem and your approach.</p>
+              <p class="card-actions"><a class="link" href="#">Read</a></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+          <div class="skill"><strong>Frontend</strong><span>HTML, CSS, JavaScript, React</span></div>
+          <div class="skill"><strong>Design</strong><span>Figma, UI/UX, Prototyping</span></div>
+          <div class="skill"><strong>Tools</strong><span>Git, VScode, Chrome DevTools</span></div>
+          <div class="skill"><strong>Other</strong><span>Accessibility, Testing, Responsive Design</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <div class="contact-grid">
+          <form class="contact-form" action="mailto:your.email@example.com" method="post" enctype="text/plain">
+            <label for="name">Name</label>
+            <input id="name" name="name" required />
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required />
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <div class="form-actions">
+              <button class="btn" type="submit">Send</button>
+            </div>
+          </form>
+          <aside class="contact-info">
+            <p>Prefer email? <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+            <p>LinkedIn · GitHub · Dribbble links go here.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>© <span id="year"></span> Your Name — Built with care.</p>
+      <nav class="footer-nav"><a href="#">Privacy</a><a href="#">Terms</a></nav>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
